@@ -28,7 +28,7 @@ This repository showcases hands-on cybersecurity projects, technical exercises, 
 ## Certifications & Learning
 
 - CompTIA Security+
-- TryHackMe SOC Level 2 learning path completed
+- TryHackMe SOC Level 1 and 2 learning path completed
 - CompTIA SecAI+ — pending
 
 ## Career Goal
